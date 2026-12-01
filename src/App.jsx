@@ -1,4 +1,5 @@
 import Banner from "./components/Banner";
+import Counter from "./components/Counter";
 import Navbar from "./components/Navbar";
 
 const App = () => {
@@ -6,6 +7,7 @@ const App = () => {
     <>
       <Navbar />
       <Banner />
+      <Counter />
     </>
   );
 };
