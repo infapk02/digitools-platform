@@ -7,7 +7,7 @@ const Banner = () => {
       <div className="max-w-7xl h-full mx-auto py-6 flex justify-between items-center gap-2">
         {/* text */}
         <div className="flex-1 h-full flex flex-col justify-center space-y-4">
-          <p className="px-2 bg-purple-100 w-fit text-purple-500 rounded-full flex gap-1 items-center text-xl">
+          <p className="px-2 bg-purple-100 w-fit text-purple-500 rounded-full flex gap-1 items-center text-lg">
             <span className="block w-3 h-3 bg-purple-500 rounded-full"></span> New: AI-Powered Tools Available
           </p>
           <h1 className="text-6xl font-bold text-slate-700">Supercharge Your Digital Workflow</h1>
