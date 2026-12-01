@@ -35,7 +35,7 @@ const Navbar = () => {
         <div className="max-w-7xl mx-auto h-full flex justify-between items-center">
           {/* logo */}
           <div className="flex-1">
-            <h2 className="text-3xl font-bold bg-gradient-to-r from-purple-700 to-purple-600 bg-clip-text text-transparent cursor-pointer">
+            <h2 className="text-3xl font-bold bg-linear-to-r from-purple-700 to-purple-600 bg-clip-text text-transparent cursor-pointer">
               DigiTools
             </h2>
           </div>

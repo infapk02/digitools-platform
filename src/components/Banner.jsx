@@ -18,7 +18,7 @@ const Banner = () => {
 
           {/* buttons */}
           <div className="flex gap-4">
-            <button className="px-4 py-2 bg-gradient-to-r from-purple-600 to-purple-500 text-white font-medium rounded-full cursor-pointer">
+            <button className="px-4 py-2 bg-linear-to-r from-purple-600 to-purple-500 text-white font-medium rounded-full cursor-pointer">
               Explore Products
             </button>
 
