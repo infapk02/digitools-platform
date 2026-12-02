@@ -1,6 +1,7 @@
 import Banner from "./components/Banner";
 import Counter from "./components/Counter";
 import DigitalTools from "./components/DigitalTools";
+import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
 import Pricing from "./components/Pricing";
 import Steps from "./components/Steps";
@@ -16,6 +17,7 @@ const App = () => {
       <Steps />
       <Pricing />
       <Workflow />
+      <Footer />
     </>
   );
 };
