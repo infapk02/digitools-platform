@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Resume Builder Pro",
+    "description": "Create professional, ATS-friendly resumes in minutes.",
+    "price": 19,
+    "period": "one-time",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": ["100+ resume templates", "ATS optimization", "Export to PDF", "Custom color themes"],
+    "icon": "/src/assets/products/design-tool.png"
+  },
+  {
+    "id": 2,
+    "name": "AI Resume Writer",
+    "description": "Generate job-ready resume content with AI assistance.",
+    "price": 9,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": ["AI-powered content", "Job description analysis", "Smart suggestions", "Unlimited revisions"],
+    "icon": "/src/assets/products/operation.png"
+  },
+  {
+    "id": 3,
+    "name": "Portfolio Builder",
+    "description": "Build a stunning professional portfolio without coding.",
+    "price": 29,
+    "period": "one-time",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": ["20+ portfolio templates", "Responsive design", "Custom domain support", "SEO optimization"],
+    "icon": "/src/assets/products/portfolio.png"
+  },
+  {
+    "id": 4,
+    "name": "Career Pro",
+    "description": "Everything you need to manage and grow your career.",
+    "price": 49,
+    "period": "yearly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": ["Resume builder", "Portfolio builder", "Job tracking", "Career analytics"],
+    "icon": "/src/assets/products/shopping-cart.png"
+  },
+  {
+    "id": 5,
+    "name": "Cover Letter AI",
+    "description": "Create personalized cover letters for any job application.",
+    "price": 7,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": ["AI-generated letters", "Job-specific content", "Multiple writing styles", "Unlimited downloads"],
+    "icon": "/src/assets/products/writing_2327400 1.png"
+  },
+  {
+    "id": 6,
+    "name": "Interview Prep",
+    "description": "Prepare for interviews with personalized practice sessions.",
+    "price": 15,
+    "period": "monthly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": ["1000+ interview questions", "AI mock interviews", "Answer suggestions", "Performance tracking"],
+    "icon": "/src/assets/products/social-media.png"
+  }
+]

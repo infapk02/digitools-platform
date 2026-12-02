@@ -1,0 +1,20 @@
+import { use } from "react";
+import ToolsCard from "./ToolsCard";
+
+const ToolsContainer = ({ data }) => {
+  const result = use(data);
+  const toolsData = result.data;
+
+  return (
+    <>
+      <div className="w-full h-fit grid grid-cols-3 mt-10 gap-6">
+        {/* product card */}
+        {toolsData.map((tool) => (
+          <ToolsCard key={tool.id} tool={tool} />
+        ))}
+      </div>
+    </>
+  );
+};
+
+export default ToolsContainer;
