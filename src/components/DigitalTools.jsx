@@ -1,19 +1,22 @@
 import axios from "axios";
 import ToolsContainer from "./ToolsContainer";
-import { Suspense } from "react";
+import { Suspense, useState } from "react";
+import CartContainer from "./CartContainer";
 
-const DigitalTools = () => {
-  const fetchData = () => {
-    const response = axios.get("/products.json");
-    return response;
+const DigitalTools = ({ cartItems, setCartItems }) => {
+  const [isActive, setIsActive] = useState(true);
+
+  const [data] = useState(() => axios.get("/products.json"));
+
+  const handleCartFunctionalities = (product) => {
+    const products = [...cartItems, product];
+    setCartItems(products);
   };
-
-  const data = fetchData();
 
   return (
     <>
-      <section className="w-full h-fit py-10">
-        <div className="max-w-7xl mx-auto py-6">
+      <section className="w-full min-h-screen py-10">
+        <div className="max-w-7xl mx-auto">
           {/* heading */}
           <div className="text-center">
             <h2 className="text-5xl font-medium text-slate-700">Premium Digital Tools</h2>
@@ -24,18 +27,34 @@ const DigitalTools = () => {
 
             {/* buttons */}
             <div className="p-1 bg-gray-50 w-fit mx-auto mt-4 rounded-full shadow">
-              <button className="text-lg px-6 py-1.5 bg-linear-to-r from-purple-700 to-purple-500 rounded-full text-white cursor-pointer">
+              <button
+                onClick={() => setIsActive(true)}
+                className={`cursor-pointer text-lg px-6 py-1.5 rounded-full ${isActive === true ? "bg-linear-to-r from-purple-700 to-purple-500 text-white" : ""}`}
+              >
                 Products
               </button>
 
-              <button className="text-lg px-6 py-1.5 bg-linear-to-r cursor-pointer">Cart</button>
+              <button
+                onClick={() => setIsActive(false)}
+                className={`${isActive === false ? "text-lg px-6 py-1.5 bg-linear-to-r from-purple-700 to-purple-500 rounded-full text-white" : "text-lg px-6 py-1.5"} cursor-pointer`}
+              >
+                Cart{cartItems.length ? <span>({cartItems.length})</span> : ""}
+              </button>
             </div>
           </div>
 
           {/* products container */}
-          <Suspense fallback={<p className="text-2xl text-center">Loading...</p>}>
-            <ToolsContainer data={data} />
-          </Suspense>
+          {isActive === true ? (
+            <Suspense fallback={<p className="text-2xl text-center mt-20">Loading...</p>}>
+              <ToolsContainer handleCartFunctionalities={handleCartFunctionalities} data={data} />
+            </Suspense>
+          ) : cartItems.length ? (
+            <CartContainer cartItems={cartItems} setCartItems={setCartItems} />
+          ) : (
+            <div className="w-4xl mx-auto mt-10 rounded-lg h-60 p-6 border-2 border-gray-200 bg-gray-200 flex justify-center items-center">
+              <h3 className="text-2xl capitalize text-gray-500">your cart is empty</h3>
+            </div>
+          )}
         </div>
       </section>
     </>

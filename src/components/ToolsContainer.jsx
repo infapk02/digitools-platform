@@ -1,7 +1,7 @@
 import { use } from "react";
 import ToolsCard from "./ToolsCard";
 
-const ToolsContainer = ({ data }) => {
+const ToolsContainer = ({ data, handleCartFunctionalities }) => {
   const result = use(data);
   const toolsData = result.data;
 
@@ -10,7 +10,7 @@ const ToolsContainer = ({ data }) => {
       <div className="w-full h-fit grid grid-cols-3 mt-10 gap-6">
         {/* product card */}
         {toolsData.map((tool) => (
-          <ToolsCard key={tool.id} tool={tool} />
+          <ToolsCard handleCartFunctionalities={handleCartFunctionalities} key={tool.id} tool={tool} />
         ))}
       </div>
     </>

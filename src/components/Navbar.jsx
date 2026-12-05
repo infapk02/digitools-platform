@@ -1,6 +1,6 @@
 import { ShoppingCart } from "lucide-react";
 
-const Navbar = () => {
+const Navbar = ({ cartItems }) => {
   const navItems = [
     {
       id: 1,
@@ -55,9 +55,11 @@ const Navbar = () => {
           <div className="flex-1 flex justify-end items-center">
             <div className="relative p-4">
               <ShoppingCart size={28} />
-              <div className="w-5 h-5 rounded-full bg-red-500 text-white flex justify-center items-center text-xs absolute top-2 right-2">
-                10
-              </div>
+              {cartItems.length > 0 && (
+                <div className="w-5 h-5 rounded-full bg-red-500 text-white flex justify-center items-center text-xs absolute top-2 right-2">
+                  {cartItems.length}
+                </div>
+              )}
             </div>
 
             <div className="flex">

@@ -1,6 +1,6 @@
 import { Check } from "lucide-react";
 
-const ToolsCard = ({ tool }) => {
+const ToolsCard = ({ tool, handleCartFunctionalities }) => {
   const { tag, features, period, price, description, name, icon } = tool;
   return (
     <>
@@ -27,7 +27,10 @@ const ToolsCard = ({ tool }) => {
             ))}
           </ul>
 
-          <button className="text-lg font-medium capitalize text-center bg-linear-to-r from-purple-700 to bg-purple-500 w-full text-white rounded-full py-2 cursor-pointer">
+          <button
+            onClick={() => handleCartFunctionalities(tool)}
+            className="text-lg font-medium capitalize text-center bg-linear-to-r from-purple-700 to bg-purple-500 w-full text-white rounded-full py-2 cursor-pointer"
+          >
             buy now
           </button>
         </div>

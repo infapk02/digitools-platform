@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Banner from "./components/Banner";
 import Counter from "./components/Counter";
 import DigitalTools from "./components/DigitalTools";
@@ -8,12 +9,13 @@ import Steps from "./components/Steps";
 import Workflow from "./components/Workflow";
 
 const App = () => {
+  const [cartItems, setCartItems] = useState([]);
   return (
     <>
-      <Navbar />
+      <Navbar cartItems={cartItems} />
       <Banner />
       <Counter />
-      <DigitalTools />
+      <DigitalTools cartItems={cartItems} setCartItems={setCartItems} />
       <Steps />
       <Pricing />
       <Workflow />

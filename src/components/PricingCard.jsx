@@ -31,7 +31,7 @@ const PricingCard = ({ plan }) => {
         </ul>
 
         <button
-          className={`${popular ? "bg-white text-purple-700" : "bg-linear-to-r from-purple-700 to-purple-500 text-white"} w-full py-2.5 rounded-full text-xl font-medium`}
+          className={`${popular ? "bg-white text-purple-700" : "bg-linear-to-r from-purple-700 to-purple-500 text-white"} w-full py-2.5 rounded-full text-xl font-medium cursor-pointer`}
         >
           {buttonText}
         </button>
