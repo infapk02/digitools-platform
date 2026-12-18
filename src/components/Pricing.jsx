@@ -54,14 +54,14 @@ const Pricing = () => {
         <div className="max-w-7xl mx-auto py-6">
           {/* headings */}
           <div className="text-center">
-            <h2 className="text-5xl font-medium text-slate-700">Simple, Transparent Pricing</h2>
-            <p className="text-lg text-slate-500 mt-3">
+            <h2 className="text-3xl lg:text-5xl font-medium text-slate-700">Simple, Transparent Pricing</h2>
+            <p className="text-base lg:text-lg text-slate-500 mt-3">
               Choose the plan that fits your needs. Upgrade or downgrade anytime.
             </p>
           </div>
 
           {/* cards */}
-          <div className="grid grid-cols-3 mt-14 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-14 gap-6 px-2 lg:px-0">
             {pricingPlans.map((plan) => (
               <PricingCard plan={plan} key={plan.id} />
             ))}
